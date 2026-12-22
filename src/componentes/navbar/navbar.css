@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@property --angulo {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.navbar {
+  width: fit-content;
+  height: auto;
+  background:
+    linear-gradient(#202124, #202124) padding-box,
+    conic-gradient(from var(--angulo),
+      #202124,
+      #0364ff,
+      #60a5fa,
+      #0364ff,
+      #202124) border-box;
+
+  border: 2px solid transparent;
+  border-radius: 24px;
+  padding: 16px 40px;
+
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+
+  animation: bordaGirada 4s linear infinite;
+}
+
+@keyframes bordaGirada {
+  to {
+    --angulo: 360deg;
+  }
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+.navbar-links a {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #0364ff;
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 14px 20px;
+  }
+
+  .navbar-links {
+    gap: 24px;
+  }
+
+  .navbar-links a {
+    font-size: 13px;
+  }
+}

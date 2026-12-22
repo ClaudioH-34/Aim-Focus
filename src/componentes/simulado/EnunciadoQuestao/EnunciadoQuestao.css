@@ -1,0 +1,154 @@
+.enunciado {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 0 20px;
+}
+
+.enunciado-paragrafo {
+  margin: 0;
+  color: #e4e4e7;
+  font-size: 15.5px;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: 0.005em;
+}
+
+.enunciado-unico {
+  color: #f4f4f5;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.enunciado-comando {
+  margin-top: 2px;
+  color: #fafafa;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.enunciado-destaque {
+  color: #93c5fd;
+  font-weight: 700;
+}
+
+.enunciado-negativo {
+  color: #fbbf24;
+  font-weight: 700;
+}
+
+.enunciado-lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 2px 0;
+  padding: 12px 14px;
+  background: #141417;
+  border: 1px solid #27272a;
+  border-radius: 10px;
+}
+
+.enunciado-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #d4d4d8;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.enunciado-marcador {
+  flex-shrink: 0;
+  min-width: 24px;
+  color: #60a5fa;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.enunciado-vf {
+  flex-shrink: 0;
+  color: #71717a;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.9;
+}
+
+.enunciado-citacao {
+  margin: 2px 0;
+  padding: 10px 14px;
+  color: #d4d4d8;
+  background: #141417;
+  border-left: 3px solid #2563eb;
+  border-radius: 0 8px 8px 0;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.65;
+}
+
+.enunciado-dados {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  background: #141417;
+  border: 1px solid #27272a;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.enunciado-dados-linha {
+  color: #d4d4d8;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.enunciado-formula {
+  padding: 12px 16px;
+  color: #fafafa;
+  background: #141417;
+  border: 1px solid #27272a;
+  border-radius: 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 600px) {
+  .enunciado {
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .enunciado-paragrafo,
+  .enunciado-unico {
+    font-size: 14.5px;
+    line-height: 1.65;
+  }
+
+  .enunciado-comando {
+    font-size: 14px;
+  }
+
+  .enunciado-lista {
+    padding: 10px 12px;
+  }
+
+  .enunciado-item,
+  .enunciado-citacao {
+    font-size: 13.5px;
+  }
+
+  .enunciado-dados-linha {
+    font-size: 12px;
+  }
+}

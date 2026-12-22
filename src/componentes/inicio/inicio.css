@@ -1,0 +1,67 @@
+.inicio {
+  min-height: 100vh;
+  background: #09090b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px 40px;
+}
+
+.inicio-content {
+  max-width: 850px;
+  text-align: center;
+}
+
+.inicio-tag {
+  color: #3b82f6;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.inicio h1 {
+  color: white;
+  font-size: clamp(35px, 6vw, 65px);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 25px 0;
+}
+
+.inicio h1 {
+  animation: flutuar 3s ease-in-out infinite;
+}
+
+.inicio h1 .destaque {
+  color: #3b82f6;
+}
+
+@keyframes flutuar {
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.inicio p {
+  color: #a1a1aa;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 550px;
+  margin: 0 auto 35px;
+}
+
+.inicio-button {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 16px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.inicio-button:hover {
+  background: #3b82f6;
+  transform: translateY(-3px);
+}
